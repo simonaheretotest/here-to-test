@@ -24,6 +24,6 @@
 
 ## Work samples
 - Lithuanian localization and voiceover review for an international consumer platform (Upwork, client endorsement)
-- Several test cycles on a Lithuanian HR pay-equity web app (EU Pay Transparency Directive)
+- Several test cycles on HR software for pay transparency and job evaluation
 - Public website QA audit with prioritised bug reports: https://github.com/simonaheretotest/qa-portfolio/issues
 - Playwright + TypeScript E2E suite with GitHub Actions CI: https://github.com/simonaheretotest/playwright-e2e-demo
